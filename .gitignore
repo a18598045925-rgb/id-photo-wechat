@@ -3,3 +3,9 @@ miniprogram_npm/
 .DS_Store
 *.log
 .idea/
+deploy_*.py
+check_*.py
+quick_check.py
+final_verify.py
+push_to_github.bat
+api_test.py
